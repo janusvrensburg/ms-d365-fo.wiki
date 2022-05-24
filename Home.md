@@ -3,7 +3,7 @@ Welcome to the ms-d365-fo wiki!
 
 <br/>
 
-```
+``` sql
 SELECT [CMP].[Id]                                                 AS [Company_ID]
       ,[CMP].[Name]                                               AS [Company_Name]
 
